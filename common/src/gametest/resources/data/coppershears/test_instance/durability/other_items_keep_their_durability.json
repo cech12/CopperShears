@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "coppershears:durability/other_items_keep_their_durability",
+  "environment": "coppershears:durability_200",
+  "structure": "coppershears:platform",
+  "max_ticks": 100
+}
