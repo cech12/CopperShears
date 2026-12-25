@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "function": "coppershears:durability/default_while_config_is_not_loaded",
+  "environment": "coppershears:durability_200",
+  "structure": "coppershears:platform",
+  "max_ticks": 100
+}
