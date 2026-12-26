@@ -2,6 +2,7 @@ package de.cech12.coppershears.item;
 
 import de.cech12.coppershears.platform.Services;
 import net.minecraft.core.component.DataComponents;
+import net.minecraft.core.dispenser.DispenseBehaviorIds;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ShearsItem;
 
@@ -14,7 +15,8 @@ public class CopperShearsItem extends ShearsItem {
      * Constructs a CopperShearsItem by configure it to stack to one item.
      */
     public CopperShearsItem(Properties properties) {
-        super(properties.stacksTo(1).component(DataComponents.TOOL, ShearsItem.createToolProperties()));
+        super(properties.stacksTo(1).delayedComponent(DataComponents.TOOL, ShearsItem::createToolProperties)
+                .dispensed(DispenseBehaviorIds.SHEARS));
     }
 
     /**
